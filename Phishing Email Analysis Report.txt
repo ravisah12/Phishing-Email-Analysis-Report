@@ -1,0 +1,74 @@
+1. Sender Details
+From: support@paypa1.com
+Spoofed Domain: Yes (paypa1.com instead of paypal.com)
+Analysis:
+Email appears to be from PayPal but is using a lookalike domain to trick the recipient.
+
+2. Header Analysis
+Tool Used: Google Message Header Analyzer
+
+Key Findings:
+
+SPF: Fail
+
+DKIM: Not Signed
+
+DMARC: None
+
+Sending IP: 185.27.142.12 (Unknown, suspicious origin)
+
+Return-Path differs from From address: Yes
+
+3. Links and Attachments
+Visible link: https://www.paypal.com/verify
+
+Actual redirect link (on hover): http://malicious.ru/pp/login
+
+Link Mismatch: Found (phishing technique)
+
+Attachment: Invoice.pdf.exe
+
+Double extension
+
+Suspicious executable disguised as a PDF
+
+4. Language and Content Analysis
+The email attempts to create urgency using phrases like:
+
+“Your account has been limited. Please verify within 24 hours or it will be permanently closed.”
+
+Other red flags:
+
+Poor grammar: “Your account are limited.”
+
+Spelling mistakes
+
+Inconsistent formatting
+
+5. Summary of Phishing Indicators
+✅ Identified Red Flags:
+
+Spoofed sender address
+
+Failing SPF authentication
+
+Suspicious sending IP address
+
+Mismatched URLs
+
+Suspicious file attachment
+
+Urgent and threatening tone
+
+Grammar/spelling issues
+
+🟢 Conclusion:
+The email shows clear signs of phishing and is unsafe to interact with.
+
+6. Tools Used for Analysis
+Purpose	Tool Link
+Header Analyzer	Google Message Header Analyzer
+Header Check	MxToolbox
+URL Scan	VirusTotal
+Attachment Scan	Hybrid Analysis
+Domain Info	Who.is
